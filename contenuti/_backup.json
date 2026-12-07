@@ -1,9 +1,9 @@
 {
   "_nota": "Scritto dal workflow di backup. Non modificare a mano: viene riscritto a ogni esecuzione.",
-  "ultimo_backup": "2026-11-30",
+  "ultimo_backup": "2026-12-07",
   "esito": "success",
-  "dimensione_byte": 10492548,
-  "archivio": "demo-pannello-git-2026-11-30.tar.gz",
+  "dimensione_byte": 10492515,
+  "archivio": "demo-pannello-git-2026-12-07.tar.gz",
   "destinazione": "Backblaze B2, bucket del Cliente",
   "contenuto": ["contenuti/", "assets/", "storia git"],
   "escluso": ["admin/ (software di terzi riscaricabile)", "dist/", "node_modules/"]
